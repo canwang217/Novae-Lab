@@ -1,0 +1,92 @@
+{
+  "method": "slide_ot",
+  "rho": 0.25,
+  "seed": 2,
+  "initial": {
+    "kmeans_readout": {
+      "ari": 0.5489613956232355,
+      "nmi": 0.5406724836111517,
+      "accuracy_oracle_mapping": 0.7094907407407407,
+      "macro_f1_oracle_mapping": 0.5743727071381953,
+      "n_clusters_used": 4,
+      "rare_f1_oracle_mapping": 0.0,
+      "rare_best_cluster_f1": 0.03350083752093802,
+      "absent_slide_false_positive_rate": 0.1814236111111111,
+      "rare_proportion_absolute_error": 0.1579861111111111,
+      "edge_agreement": 0.8304738562091504,
+      "truth_edge_agreement": 0.9370915032679739,
+      "boundary_accuracy_oracle_mapping": 0.5819935691318328,
+      "interior_accuracy_oracle_mapping": 0.7374735356386732,
+      "shared_domain_conditional_jsd": 0.025035343514131548
+    },
+    "prototype_readout": {
+      "ari": 0.2807817542662746,
+      "nmi": 0.2848725164006234,
+      "accuracy_oracle_mapping": 0.5758101851851852,
+      "macro_f1_oracle_mapping": 0.3543335545694618,
+      "n_clusters_used": 2,
+      "rare_f1_oracle_mapping": 0.0,
+      "rare_best_cluster_f1": 0.01415929203539823,
+      "absent_slide_false_positive_rate": 0.0,
+      "rare_proportion_absolute_error": 0.006944444444444444,
+      "edge_agreement": 0.8817401960784313,
+      "truth_edge_agreement": 0.9370915032679739,
+      "boundary_accuracy_oracle_mapping": 0.3858520900321543,
+      "interior_accuracy_oracle_mapping": 0.6175017642907551,
+      "shared_domain_conditional_jsd": 0.014943029121061071
+    },
+    "diagnostics": {
+      "embedding_effective_rank": 6.364617824554443,
+      "mean_embedding_variance": 0.005574314389377832,
+      "used_prototypes": 6,
+      "prototype_count": 16,
+      "largest_prototype_fraction": 0.6423611111111112
+    }
+  },
+  "final": {
+    "kmeans_readout": {
+      "ari": 0.8577032924916321,
+      "nmi": 0.8324576762982175,
+      "accuracy_oracle_mapping": 0.9103009259259259,
+      "macro_f1_oracle_mapping": 0.7110645994015025,
+      "n_clusters_used": 4,
+      "rare_f1_oracle_mapping": 0.0,
+      "rare_best_cluster_f1": 0.045627376425855515,
+      "absent_slide_false_positive_rate": 0.07465277777777778,
+      "rare_proportion_absolute_error": 0.06712962962962964,
+      "edge_agreement": 0.9074754901960784,
+      "truth_edge_agreement": 0.9370915032679739,
+      "boundary_accuracy_oracle_mapping": 0.5337620578778135,
+      "interior_accuracy_oracle_mapping": 0.9929428369795342,
+      "shared_domain_conditional_jsd": 0.002301876778515544
+    },
+    "prototype_readout": {
+      "ari": 0.07414452532684217,
+      "nmi": 0.19238268067653877,
+      "accuracy_oracle_mapping": 0.45601851851851855,
+      "macro_f1_oracle_mapping": 0.33967559228495525,
+      "n_clusters_used": 4,
+      "rare_f1_oracle_mapping": 0.018867924528301886,
+      "rare_best_cluster_f1": 0.1487603305785124,
+      "absent_slide_false_positive_rate": 0.04774305555555555,
+      "rare_proportion_absolute_error": 0.0474537037037037,
+      "edge_agreement": 0.7575571895424836,
+      "truth_edge_agreement": 0.9370915032679739,
+      "boundary_accuracy_oracle_mapping": 0.5401929260450161,
+      "interior_accuracy_oracle_mapping": 0.43754410726887794,
+      "shared_domain_conditional_jsd": 0.021286510863417492
+    },
+    "diagnostics": {
+      "embedding_effective_rank": 1.93365478515625,
+      "mean_embedding_variance": 0.029364734888076782,
+      "used_prototypes": 15,
+      "prototype_count": 16,
+      "largest_prototype_fraction": 0.2326388888888889
+    }
+  },
+  "runtime_seconds": 20.35214407600006,
+  "training_seconds": 17.09153876000005,
+  "training_steps": 300,
+  "status": "completed",
+  "claims_scope": "This small synthetic transductive experiment is not evidence of Novae foundation-model performance on real biological data."
+}

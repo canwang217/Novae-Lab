@@ -1,0 +1,94 @@
+{
+  "expected_runs": 27,
+  "completed_runs": 27,
+  "failed_or_missing_runs": [],
+  "source_hashes": {
+    "src/novae_lab/mini.py": {
+      "declared": "5df7bd027efb53f6173eab64f8634d58beac3f8917039e362030babefc8a2b16",
+      "current": "5df7bd027efb53f6173eab64f8634d58beac3f8917039e362030babefc8a2b16",
+      "matches": true
+    },
+    "src/novae_lab/sinkhorn.py": {
+      "declared": "0d923eb208952061874612a44152d78152aac3fdaaff07281efdc714bc9d66e5",
+      "current": "0d923eb208952061874612a44152d78152aac3fdaaff07281efdc714bc9d66e5",
+      "matches": true
+    },
+    "src/novae_lab/synthetic.py": {
+      "declared": "57e391950ab007bfc8fb3007c176753ed09743b8917e5cb6638dba4eb77d159a",
+      "current": "57e391950ab007bfc8fb3007c176753ed09743b8917e5cb6638dba4eb77d159a",
+      "matches": true
+    },
+    "src/novae_lab/metrics.py": {
+      "declared": "d87021c62586c9a88f0601355e498083bb49f6d690cb8370772b30b282d7f261",
+      "current": "d87021c62586c9a88f0601355e498083bb49f6d690cb8370772b30b282d7f261",
+      "matches": true
+    },
+    "scripts/run_mini.py": {
+      "declared": "9ecbc58564038c6386a01144d5e288ab5aa523feb20e15189be875b10d665840",
+      "current": "9ecbc58564038c6386a01144d5e288ab5aa523feb20e15189be875b10d665840",
+      "matches": true
+    }
+  },
+  "paired_initial_max_abs_difference": {
+    "rare02_seed0_no_ot": 0.0,
+    "rare02_seed0_full_ot": 0.0,
+    "rare02_seed0_slide_ot": 0.0,
+    "rare02_seed1_no_ot": 0.0,
+    "rare02_seed1_full_ot": 0.0,
+    "rare02_seed1_slide_ot": 0.0,
+    "rare02_seed2_no_ot": 0.0,
+    "rare02_seed2_full_ot": 0.0,
+    "rare02_seed2_slide_ot": 0.0,
+    "rare05_seed0_no_ot": 0.0,
+    "rare05_seed0_full_ot": 0.0,
+    "rare05_seed0_slide_ot": 0.0,
+    "rare05_seed1_no_ot": 0.0,
+    "rare05_seed1_full_ot": 0.0,
+    "rare05_seed1_slide_ot": 0.0,
+    "rare05_seed2_no_ot": 0.0,
+    "rare05_seed2_full_ot": 0.0,
+    "rare05_seed2_slide_ot": 0.0,
+    "rare10_seed0_no_ot": 0.0,
+    "rare10_seed0_full_ot": 0.0,
+    "rare10_seed0_slide_ot": 0.0,
+    "rare10_seed1_no_ot": 0.0,
+    "rare10_seed1_full_ot": 0.0,
+    "rare10_seed1_slide_ot": 0.0,
+    "rare10_seed2_no_ot": 0.0,
+    "rare10_seed2_full_ot": 0.0,
+    "rare10_seed2_slide_ot": 0.0
+  },
+  "nonfinite_metrics": [],
+  "all_training_steps": [
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300
+  ],
+  "all_initializations_exactly_paired": true,
+  "all_completed": true,
+  "all_source_hashes_match": true
+}

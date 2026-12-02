@@ -1,0 +1,25 @@
+{
+  "completed": true,
+  "official_hierarchy_ari_by_retention": {
+    "0.75": {
+      "mean": 0.4875389750358344,
+      "sd": 0.042790484225039394
+    },
+    "0.5": {
+      "mean": 0.354468152637508,
+      "sd": 0.07270633233334536
+    },
+    "0.25": {
+      "mean": 0.1715860370571672,
+      "sd": 0.038783658524819846
+    }
+  },
+  "official_cosine_at_75pct": 0.9489010572433472,
+  "control_global_pca_edge_agreement": 0.977472421755698,
+  "control_global_pca_ari": 0.07241174898728218,
+  "no_ot_one_prototype_collapse_runs": 6,
+  "no_ot_total_runs": 9,
+  "control_run_count": 189,
+  "mini_run_count": 27,
+  "evidence": "Each value is read from recorded output tables; see reports/MEETING_NOTES_zh.md"
+}

@@ -1,0 +1,18 @@
+ rare_fraction   method  ari_mean  ari_std  rare_f1_oracle_mapping_mean  rare_f1_oracle_mapping_std  used_prototypes_mean  largest_prototype_fraction_mean
+          0.02  full_ot  0.859696 0.005978                     0.000000                    0.000000             16.000000                         0.175540
+          0.02    no_ot  0.393838 0.330720                     0.000000                    0.000000              1.333333                         0.887153
+          0.02 slide_ot  0.865952 0.007370                     0.000000                    0.000000             15.666667                         0.229360
+          0.05  full_ot  0.849230 0.007669                     0.016540                    0.007329             16.000000                         0.181327
+          0.05    no_ot  0.387474 0.320407                     0.032990                    0.057140              1.333333                         0.887153
+          0.05 slide_ot  0.856514 0.007628                     0.018222                    0.009141             15.666667                         0.201003
+          0.10  full_ot  0.835028 0.005807                     0.066047                    0.015713             16.000000                         0.191551
+          0.10    no_ot  0.387778 0.305145                     0.059986                    0.103899              1.333333                         0.887346
+          0.10 slide_ot  0.831909 0.016927                     0.037778                    0.035721             15.666667                         0.203704
+{
+  "completed_runs": 27,
+  "expected_runs": 27,
+  "failed_or_missing_runs": [],
+  "all_initializations_exactly_paired": true,
+  "all_source_hashes_match": true,
+  "nonfinite_metrics": []
+}

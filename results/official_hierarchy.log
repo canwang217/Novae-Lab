@@ -1,0 +1,6 @@
+Loading weights from local directory
+OFFICIAL HIERARCHY 9 core domains 7
+ retention  ari_mean   ari_sd  agreement_mean  agreement_sd  prototype_agreement_mean  domains_mean
+      0.25  0.171586 0.038784        0.488281      0.092186                  0.138021      9.000000
+      0.50  0.354468 0.072706        0.650391      0.065532                  0.307292      9.000000
+      0.75  0.487539 0.042790        0.764648      0.015348                  0.488281      8.333333

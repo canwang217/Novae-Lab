@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "analysis_type": "Exploratory secondary diagnostics added after the primary protocol was defined",
+  "no_new_encoder_inference": true,
+  "cluster_counts": [
+    4,
+    8,
+    16
+  ],
+  "centering_rule": "Subtract the full-panel representation mean from BOTH baseline and perturbed representations; never center each panel separately",
+  "primary_results_unchanged": "Primary K=8 stability metrics remain in metrics.csv and summary.csv"
+}

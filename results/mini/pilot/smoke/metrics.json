@@ -1,0 +1,64 @@
+{
+  "method": "full_ot",
+  "rho": 0.3,
+  "seed": 0,
+  "initial": {
+    "kmeans_readout": {
+      "ari": 0.47249050817895766,
+      "rare_f1": 0.0,
+      "rare_precision": 0.0,
+      "rare_recall": 0.0,
+      "predicted_clusters": 4,
+      "shared_ari": 0.4768884580314481,
+      "rare_false_positive_rate_absent_slides": 0.125
+    },
+    "prototype_readout": {
+      "ari": 0.25663817545462053,
+      "rare_f1": 0.0,
+      "rare_precision": 0.0,
+      "rare_recall": 0.0,
+      "predicted_clusters": 4,
+      "shared_ari": 0.26732354845251366,
+      "rare_false_positive_rate_absent_slides": 0.07291666666666667
+    },
+    "diagnostics": {
+      "embedding_effective_rank": 6.03852653503418,
+      "mean_embedding_variance": 0.007214819546788931,
+      "used_prototypes": 4,
+      "prototype_count": 16,
+      "largest_prototype_fraction": 0.46296296296296297
+    }
+  },
+  "final": {
+    "kmeans_readout": {
+      "ari": 0.49834577405736347,
+      "rare_f1": 0.0,
+      "rare_precision": 0.0,
+      "rare_recall": 0.0,
+      "predicted_clusters": 4,
+      "shared_ari": 0.5026052058225163,
+      "rare_false_positive_rate_absent_slides": 0.13194444444444445
+    },
+    "prototype_readout": {
+      "ari": 0.2562260631272812,
+      "rare_f1": 0.14285714285714285,
+      "rare_precision": 0.08571428571428572,
+      "rare_recall": 0.42857142857142855,
+      "predicted_clusters": 4,
+      "shared_ari": 0.2556729531822706,
+      "rare_false_positive_rate_absent_slides": 0.059027777777777776
+    },
+    "diagnostics": {
+      "embedding_effective_rank": 4.628795623779297,
+      "mean_embedding_variance": 0.011923612095415592,
+      "used_prototypes": 9,
+      "prototype_count": 16,
+      "largest_prototype_fraction": 0.36342592592592593
+    }
+  },
+  "runtime_seconds": 5.30547548200002,
+  "training_seconds": 1.009349969999903,
+  "training_steps": 12,
+  "status": "completed",
+  "claims_scope": "This small synthetic transductive experiment is not evidence of Novae foundation-model performance on real biological data."
+}

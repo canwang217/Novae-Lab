@@ -1,0 +1,83 @@
+{
+  "controls_grid_complete": true,
+  "controls_metrics_all_finite": true,
+  "paired_strength_geography_equal": true,
+  "paired_strength_labels_equal": true,
+  "paired_strength_edges_equal": true,
+  "batch_strength_changes_counts": true,
+  "no_cross_slide_edges": true,
+  "edge_radius_respected": true,
+  "mean_operator_row_stochastic": true,
+  "oracle_permutation_ari": 1.0,
+  "oracle_permutation_accuracy": 1.0,
+  "oracle_permutation_rare_f1": 1.0,
+  "oracle_permutation_absent_fp": 0.0,
+  "saved_example_max_metric_recalculation_error": 1.1102230246251565e-16,
+  "sinkhorn_script_hash_matches_manifest": true,
+  "snapshot_sha256": {
+    "src/novae_lab/synthetic.py": "57e391950ab007bfc8fb3007c176753ed09743b8917e5cb6638dba4eb77d159a",
+    "src/novae_lab/graph.py": "5dfbc5b94aeb7cf43bde0a9e54f5263ec17c67e1d0c3cb854aa6583f55ed0c3b",
+    "src/novae_lab/metrics.py": "d87021c62586c9a88f0601355e498083bb49f6d690cb8370772b30b282d7f261",
+    "scripts/run_controls.py": "49c69f70bd48e5cf0ef4139e2292a9627c979c9e4eb0876db692d48deff6daa3",
+    "src/novae_lab/mini.py": "5df7bd027efb53f6173eab64f8634d58beac3f8917039e362030babefc8a2b16",
+    "src/novae_lab/sinkhorn.py": "0d923eb208952061874612a44152d78152aac3fdaaff07281efdc714bc9d66e5",
+    "scripts/run_mini.py": "9ecbc58564038c6386a01144d5e288ab5aa523feb20e15189be875b10d665840",
+    "scripts/run_official.py": "935b462476d68fd65aec536b3d5a50618638b628bfb8d584c1a810829f2542fb",
+    "results/controls/metrics.csv": "2d543d713163a0610fc2dc28abe3ac18d0bfc69c5f0afab41a0a55401bbc492b"
+  },
+  "mini_independent_checks": {
+    "official_package_version": "1.0.1",
+    "mini_vs_official_sinkhorn_max_abs_error": 5.551115123125783e-16,
+    "numpy_vs_official_sinkhorn_max_abs_error": 8.881784197001252e-16,
+    "mini_gene_order_max_abs_error": 1.1920928955078125e-06,
+    "mini_valid_centers": 192,
+    "mini_patch_cross_slide_count": 0,
+    "mini_center_missing_count": 0
+  },
+  "official_independent_checks": {
+    "official_completed_rows": 20,
+    "official_recalculated_perturbation_rows": 18,
+    "official_nested_gene_panels": true,
+    "official_fixed_centroid_label_reconstruction_exact": true,
+    "official_recalculated_metric_max_errors": {
+      "ari": 1.1102230246251565e-16,
+      "agreement": 0.0,
+      "cosine": 1.1102230246251565e-16,
+      "knn": 8.326672684688674e-17
+    },
+    "official_core_cells": 1024,
+    "official_roi_cells_with_halo": 1287,
+    "official_known_genes": 327,
+    "official_permutation_control": {
+      "control": "Identical complete panel, reordered gene columns and gene identifiers together",
+      "max_abs_embedding_difference": 1.1920928955078125e-07,
+      "mean_cosine": 1.0,
+      "runtime_seconds": 8.641993113000012,
+      "passed": true
+    }
+  },
+  "official_hierarchy_label_recalculation_error": 5.551115123125783e-17,
+  "official_hierarchy_rows": 9,
+  "official_hierarchy_npz_loads_without_pickle": true,
+  "mini_final_independent_checks": {
+    "completed_runs": 27,
+    "recalculated_phase_readout_metric_pairs": 108,
+    "maximum_ari_or_rare_f1_recalculation_error": 0.0,
+    "maximum_paired_initial_embedding_difference": 0.0,
+    "training_steps_values": [
+      300
+    ],
+    "source_hashes_match_declared": {
+      "src/novae_lab/mini.py": true,
+      "src/novae_lab/sinkhorn.py": true,
+      "src/novae_lab/synthetic.py": true,
+      "src/novae_lab/metrics.py": true,
+      "scripts/run_mini.py": true
+    },
+    "all_saved_embeddings_and_scores_finite": true,
+    "input_labels_and_slide_ids_unchanged": true,
+    "saved_prototype_leaves_match_score_argmax": true
+  },
+  "grid_runner_args_shadowing_fixed": true,
+  "grid_runner_existing_output_guard_passed": true
+}

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/official/
+docs/paper_extracted.txt
+logs/*.tmp

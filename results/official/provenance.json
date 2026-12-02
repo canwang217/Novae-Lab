@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "experiment_level": "Official pretrained frozen encoder plus controlled same-slide gene-panel perturbation; not foundation-model pretraining reproduction",
+  "metadata": {
+    "full_slide_cells": 58231,
+    "full_slide_genes": 347,
+    "known_genes": 327,
+    "roi_cells_including_halo": 1287,
+    "evaluation_core_cells": 1024,
+    "halo_hops": 2,
+    "center_coordinate_microns": [
+      3148.712939453125,
+      2319.1540283203126
+    ],
+    "selection_rule": "Nearest core_cells cells to full-slide coordinate-wise median; all 2-hop neighbors retained as halo",
+    "preprocessing": "Pinned source log-normalized X preserved; no renormalization after dropping genes; all known genes eligible; Novae standardizes each retained gene over the same ROI cells",
+    "coordinate_units": "microns",
+    "graph": "Official novae.spatial_neighbors on the full slide; Delaunay edges truncated at 80 microns; ROI is an induced subgraph",
+    "roi_limitation": "Per-gene centering/scaling uses the ROI including halo, not the full-slide population; halo cells are excluded from downstream fitting and evaluation",
+    "halo_completeness_checked_for_every_core": true
+  },
+  "config": {
+    "experiment": "official_frozen_encoder_panel_sensitivity",
+    "novae_version": "1.0.1",
+    "source_tag": "v1.0.1",
+    "source_commit": "7ec930584b422543abd1679fc873e56db6a0c905",
+    "model_repo": "prism-oncology/novae-brain-0",
+    "model_revision": "cf8cf595bf8edd2164c5141de419c4d58639bd70",
+    "dataset_repo": "prism-oncology/novae",
+    "dataset_revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+    "dataset_path": "mouse/brain/Xenium_V1_FFPE_wildtype_2_5_months_outs.h5ad",
+    "dataset_sha256": "82fe785b21fa56ce0dc93739c58301b2e4ff313da55b170388ad77be96645106",
+    "model_sha256": "bb1f4e2198fe0594c895b8a9896405690cb46c6dbbb103d9069fff428a1c8ff2",
+    "model_config_sha256": "7ff5b1388aa880af285a3f58f4941a5e70889c68799e65e243170ea123f3cba3",
+    "core_cells": 1024,
+    "halo_hops": 2,
+    "radius_microns": 80,
+    "retentions": [
+      1.0,
+      0.75,
+      0.5,
+      0.25
+    ],
+    "panel_seeds": [
+      17,
+      29,
+      43
+    ],
+    "kmeans_seed": 101,
+    "n_domains": 8,
+    "pca_components": 32,
+    "knn_k": 15,
+    "threads": 2,
+    "batch_size": 128,
+    "num_workers": 0
+  },
+  "baseline_runtime_seconds": 14.367699173000005,
+  "completed_perturbation_runs": 9,
+  "permutation_control": {
+    "control": "Identical complete panel, reordered gene columns and gene identifiers together",
+    "max_abs_embedding_difference": 1.1920928955078125e-07,
+    "mean_cosine": 1.0,
+    "runtime_seconds": 8.641993113000012,
+    "passed": true
+  },
+  "versions": {
+    "novae": "1.0.1",
+    "torch": "2.6.0+cpu",
+    "torch-geometric": "2.8.1",
+    "scanpy": "1.12.6",
+    "anndata": "0.13.4",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "data_sha256": "82fe785b21fa56ce0dc93739c58301b2e4ff313da55b170388ad77be96645106",
+  "model_sha256": "bb1f4e2198fe0594c895b8a9896405690cb46c6dbbb103d9069fff428a1c8ff2",
+  "official_baseline_domain_key": "official_pretrained_domains",
+  "interpretation_limits": [
+    "No independent biological ground truth; all scores are consistency vs each method's own full-panel output",
+    "One spatial ROI from one publicly available slide, with no demonstrated training-data exclusion",
+    "Three panel draws quantify panel sampling variation, not biological replicate uncertainty",
+    "Gene dropout on a fixed log-normalized matrix does not simulate platform-specific capture, segmentation, or count-depth changes",
+    "PCA is an expression-only sensitivity reference, not a matched-capacity competitor",
+    "Common fixed KMeans head is used for comparable stability metrics; it is distinct from official hierarchical prototype domain assignment",
+    "No min_prototypes_ratio training or fine-tuning claim is supported by this inference experiment"
+  ]
+}

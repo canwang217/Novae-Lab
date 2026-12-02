@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "analysis_type": "Exploratory actual-official-head diagnostic using cached embeddings",
+  "fixed_hierarchy_level": 9,
+  "baseline_domains_full_roi": 8,
+  "baseline_domains_core": 7,
+  "full_panel_output_reproduced_exactly": true,
+  "hierarchy_rule": "Official find_level over baseline full-ROI leaves, chosen once for eight observed domains; same hierarchy level for all reduced panels",
+  "no_new_encoder_inference": true,
+  "no_retraining_or_prototype_updates": true,
+  "important": "Reduced panels may occupy more or fewer domains at the same hierarchy level; we do not refit the resolution to force eight each time"
+}

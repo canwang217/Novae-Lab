@@ -1,0 +1,15 @@
+{
+  "unit_tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 12,
+    "failed": 0
+  },
+  "package_editable_install": "passed",
+  "official_run_status": "completed",
+  "mini_runs_completed": 27,
+  "mini_source_hashes_match": true,
+  "mini_initializations_exactly_paired": true,
+  "independent_review": "docs/VALIDATION_REVIEW.md",
+  "pdf_pages": 8,
+  "validation_scope": "Numeric/integration checks and visual inspection, not biological validation"
+}

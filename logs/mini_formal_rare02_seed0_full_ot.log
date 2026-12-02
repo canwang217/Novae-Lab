@@ -1,0 +1,118 @@
+/workspace/scratch/08e6a939b523/Novae-Lab/.venv/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py:134: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "/workspace/scratch/08e6a939b523/Novae-Lab/.venv/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py", line 272, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+{"epoch": 1, "steps": 15, "seconds": 0.9404357820000087, "loss": 3.606398677825928, "support_size": 16.0, "code_entropy": 1.969452476501465, "marginal_error_l1": 0.03771087055404981}
+{"epoch": 2, "steps": 15, "seconds": 0.945866561999992, "loss": 2.6796019236246744, "support_size": 16.0, "code_entropy": 1.8039326429367066, "marginal_error_l1": 0.04736618747313817}
+{"epoch": 3, "steps": 15, "seconds": 0.8621143579999853, "loss": 2.3967080116271973, "support_size": 16.0, "code_entropy": 1.7771883328755698, "marginal_error_l1": 0.07215619881947835}
+{"epoch": 4, "steps": 15, "seconds": 1.0420211690000087, "loss": 2.1855133056640623, "support_size": 16.0, "code_entropy": 1.7131060441335042, "marginal_error_l1": 0.10972479333480199}
+{"epoch": 5, "steps": 15, "seconds": 0.9087885240001015, "loss": 2.1186367670694985, "support_size": 16.0, "code_entropy": 1.683875600496928, "marginal_error_l1": 0.12572982385754586}
+{"epoch": 6, "steps": 15, "seconds": 1.0841388929999312, "loss": 2.075321078300476, "support_size": 16.0, "code_entropy": 1.6705141385396323, "marginal_error_l1": 0.15465349555015565}
+{"epoch": 7, "steps": 15, "seconds": 0.9560133150000638, "loss": 2.0659255107243855, "support_size": 16.0, "code_entropy": 1.6732108831405639, "marginal_error_l1": 0.15966110477844875}
+{"epoch": 8, "steps": 15, "seconds": 0.9250901799999838, "loss": 2.0316855907440186, "support_size": 16.0, "code_entropy": 1.6793496052424113, "marginal_error_l1": 0.173676531513532}
+{"epoch": 9, "steps": 15, "seconds": 1.0498439929999677, "loss": 2.0348649501800535, "support_size": 16.0, "code_entropy": 1.693073050181071, "marginal_error_l1": 0.17597585717837017}
+{"epoch": 10, "steps": 15, "seconds": 0.968323287999965, "loss": 2.015239651997884, "support_size": 16.0, "code_entropy": 1.7056709051132202, "marginal_error_l1": 0.19330370624860127}
+{"epoch": 11, "steps": 15, "seconds": 1.247865041999944, "loss": 2.0130752404530843, "support_size": 16.0, "code_entropy": 1.7068599383036296, "marginal_error_l1": 0.19825474470853804}
+{"epoch": 12, "steps": 15, "seconds": 1.1369234759999927, "loss": 1.9942849238713583, "support_size": 16.0, "code_entropy": 1.7158276955286662, "marginal_error_l1": 0.1769988199075063}
+{"epoch": 13, "steps": 15, "seconds": 0.7496901770000477, "loss": 1.9808572769165038, "support_size": 16.0, "code_entropy": 1.7116727352142334, "marginal_error_l1": 0.1923141231139501}
+{"epoch": 14, "steps": 15, "seconds": 1.0266828540000006, "loss": 1.9672271887461343, "support_size": 16.0, "code_entropy": 1.7080372333526612, "marginal_error_l1": 0.1914571116367976}
+{"epoch": 15, "steps": 15, "seconds": 1.246923855000091, "loss": 1.9952096939086914, "support_size": 16.0, "code_entropy": 1.712497639656067, "marginal_error_l1": 0.19122963547706603}
+{"epoch": 16, "steps": 15, "seconds": 1.2588206719999562, "loss": 1.981355039278666, "support_size": 16.0, "code_entropy": 1.7144920746485393, "marginal_error_l1": 0.214248455564181}
+{"epoch": 17, "steps": 15, "seconds": 1.227104805999943, "loss": 1.989958683649699, "support_size": 16.0, "code_entropy": 1.7225796699523925, "marginal_error_l1": 0.19459686279296876}
+{"epoch": 18, "steps": 15, "seconds": 1.2524525070000436, "loss": 1.983253828684489, "support_size": 16.0, "code_entropy": 1.7255194822947184, "marginal_error_l1": 0.2077212591965993}
+{"epoch": 19, "steps": 15, "seconds": 0.9918631539999296, "loss": 1.9992470423380533, "support_size": 16.0, "code_entropy": 1.7252211491266887, "marginal_error_l1": 0.2023885687192281}
+{"epoch": 20, "steps": 15, "seconds": 0.8865030069999875, "loss": 1.980577325820923, "support_size": 16.0, "code_entropy": 1.7379700501759847, "marginal_error_l1": 0.19363738546768824}
+{
+  "method": "full_ot",
+  "rho": 0.25,
+  "seed": 0,
+  "initial": {
+    "kmeans_readout": {
+      "ari": 0.7199781822584759,
+      "nmi": 0.6918205249659791,
+      "accuracy_oracle_mapping": 0.7922453703703703,
+      "macro_f1_oracle_mapping": 0.6343053806474794,
+      "n_clusters_used": 4,
+      "rare_f1_oracle_mapping": 0.007352941176470588,
+      "rare_best_cluster_f1": 0.06666666666666667,
+      "absent_slide_false_positive_rate": 0.14322916666666666,
+      "rare_proportion_absolute_error": 0.14351851851851852,
+      "edge_agreement": 0.8677281077770974,
+      "truth_edge_agreement": 0.9371300265360277,
+      "boundary_accuracy_oracle_mapping": 0.6463022508038585,
+      "interior_accuracy_oracle_mapping": 0.8242766407904023,
+      "shared_domain_conditional_jsd": 0.01936019900177878
+    },
+    "prototype_readout": {
+      "ari": 0.4940010409550397,
+      "nmi": 0.48786592444508814,
+      "accuracy_oracle_mapping": 0.7893518518518519,
+      "macro_f1_oracle_mapping": 0.6027360504808336,
+      "n_clusters_used": 4,
+      "rare_f1_oracle_mapping": 0.0,
+      "rare_best_cluster_f1": 0.03287671232876712,
+      "absent_slide_false_positive_rate": 0.027777777777777776,
+      "rare_proportion_absolute_error": 0.01909722222222222,
+      "edge_agreement": 0.8409879567258625,
+      "truth_edge_agreement": 0.9371300265360277,
+      "boundary_accuracy_oracle_mapping": 0.5787781350482315,
+      "interior_accuracy_oracle_mapping": 0.8355681016231475,
+      "shared_domain_conditional_jsd": 0.025113091956581214
+    },
+    "diagnostics": {
+      "embedding_effective_rank": 5.557338714599609,
+      "mean_embedding_variance": 0.007818262092769146,
+      "used_prototypes": 6,
+      "prototype_count": 16,
+      "largest_prototype_fraction": 0.41550925925925924
+    }
+  },
+  "final": {
+    "kmeans_readout": {
+      "ari": 0.864163686107142,
+      "nmi": 0.841735850143567,
+      "accuracy_oracle_mapping": 0.9108796296296297,
+      "macro_f1_oracle_mapping": 0.7123619710171003,
+      "n_clusters_used": 4,
+      "rare_f1_oracle_mapping": 0.0,
+      "rare_best_cluster_f1": 0.04669260700389105,
+      "absent_slide_false_positive_rate": 0.07465277777777778,
+      "rare_proportion_absolute_error": 0.07002314814814815,
+      "edge_agreement": 0.9095733823229231,
+      "truth_edge_agreement": 0.9371300265360277,
+      "boundary_accuracy_oracle_mapping": 0.5530546623794212,
+      "interior_accuracy_oracle_mapping": 0.9894142554693014,
+      "shared_domain_conditional_jsd": 0.0034962290565346355
+    },
+    "prototype_readout": {
+      "ari": 0.6755966646412842,
+      "nmi": 0.6981837219592728,
+      "accuracy_oracle_mapping": 0.7667824074074074,
+      "macro_f1_oracle_mapping": 0.6381548695278486,
+      "n_clusters_used": 4,
+      "rare_f1_oracle_mapping": 0.0,
+      "rare_best_cluster_f1": 0.04054054054054054,
+      "absent_slide_false_positive_rate": 0.2152777777777778,
+      "rare_proportion_absolute_error": 0.20370370370370372,
+      "edge_agreement": 0.833435394978567,
+      "truth_edge_agreement": 0.9371300265360277,
+      "boundary_accuracy_oracle_mapping": 0.4694533762057878,
+      "interior_accuracy_oracle_mapping": 0.8320395201129146,
+      "shared_domain_conditional_jsd": 0.01206810664876944
+    },
+    "diagnostics": {
+      "embedding_effective_rank": 1.9746001958847046,
+      "mean_embedding_variance": 0.03191236034035683,
+      "used_prototypes": 16,
+      "prototype_count": 16,
+      "largest_prototype_fraction": 0.21238425925925927
+    }
+  },
+  "runtime_seconds": 30.034666747000074,
+  "training_seconds": 20.75055139999995,
+  "training_steps": 300,
+  "status": "completed",
+  "claims_scope": "This small synthetic transductive experiment is not evidence of Novae foundation-model performance on real biological data."
+}

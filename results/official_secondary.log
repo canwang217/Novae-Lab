@@ -1,0 +1,28 @@
+CLUSTERING RESOLUTION
+                 method  n_clusters  retention  ari_mean   ari_sd  agreement_mean
+        Expression PCA           4       0.25  0.761177 0.108741        0.892904
+        Expression PCA           4       0.50  0.916685 0.027962        0.963216
+        Expression PCA           4       0.75  0.954788 0.005577        0.978841
+        Expression PCA           8       0.25  0.719004 0.067504        0.844727
+        Expression PCA           8       0.50  0.868934 0.050814        0.935221
+        Expression PCA           8       0.75  0.939322 0.013283        0.967448
+        Expression PCA          16       0.25  0.434444 0.047526        0.641602
+        Expression PCA          16       0.50  0.689320 0.025184        0.837565
+        Expression PCA          16       0.75  0.832345 0.029113        0.916992
+Official Novae encoder           4       0.25  0.304264 0.099172        0.656250
+Official Novae encoder           4       0.50  0.451743 0.052343        0.770508
+Official Novae encoder           4       0.75  0.593549 0.048806        0.844727
+Official Novae encoder           8       0.25  0.196665 0.054366        0.395833
+Official Novae encoder           8       0.50  0.351520 0.044620        0.572266
+Official Novae encoder           8       0.75  0.470336 0.070970        0.680664
+Official Novae encoder          16       0.25  0.149005 0.045011        0.252930
+Official Novae encoder          16       0.50  0.274775 0.044359        0.433919
+Official Novae encoder          16       0.75  0.406750 0.089717        0.616536
+CENTERED DIAGNOSTICS
+                 method  retention  centered_cosine_mean  centered_cosine_sd  relative_error_mean  baseline_mean_energy_fraction
+        Expression PCA       0.25              0.737973            0.029119             0.784746                   3.204196e-14
+        Expression PCA       0.50              0.889844            0.004369             0.563932                   3.204196e-14
+        Expression PCA       0.75              0.957566            0.000417             0.340176                   3.204196e-14
+Official Novae encoder       0.25              0.463925            0.128757             0.930792                   4.178071e-01
+Official Novae encoder       0.50              0.728272            0.089771             0.634156                   4.178071e-01
+Official Novae encoder       0.75              0.871860            0.023018             0.414369                   4.178071e-01
